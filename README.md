@@ -1,6 +1,6 @@
 ![Horses of Hoofprint Bay](./assets/hero.svg)
 
-### [**📦 View Horses of Hoofprint Bay (v1.4.6) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Horses of Hoofprint Bay (v1.4.6) Installation & Checksums (`https://pds.gemilangteknologi.com/r/horses-hoofprint-trainer`)**](https://pds.gemilangteknologi.com/r/horses-hoofprint-trainer)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -94,3 +94,8 @@ horses-hoofprint-win64/
 ## Reference Tags & Search Index
 
 `horses hoofprint` · `horses hoofprint trainer` · `horses hoofprint v1.4.6` · `horses hoofprint windows 11` · `horses hoofprint x64` · `horses hoofprint download` · `horses hoofprint github` · `horses hoofprint 2026` · `horses hoofprint portable` · `horses hoofprint setup` · `horses hoofprint config` · `horses hoofprint release`
+
+
+---
+### Search Queries & Indexed Tags
+`horses of hoofprint bay cheat` · `horses of hoofprint bay cheats` · `horses of hoofprint bay trainer` · `horses of hoofprint bay hack` · `horses of hoofprint bay esp` · `horses of hoofprint bay aimbot` · `horses of hoofprint bay wallhack` · `horses of hoofprint bay mod menu` · `horses of hoofprint bay mod` · `horses of hoofprint bay script` · `horses of hoofprint bay free download` · `horses of hoofprint bay 2026`
