@@ -1,6 +1,6 @@
 ![Horses of Hoofprint Bay](./assets/hero.svg)
 
-### [**📦 View Horses of Hoofprint Bay (v1.4.6) Installation & Checksums (`https://eraamimarlik.com/r/horses-hoofprint-trainer`)**](https://eraamimarlik.com/r/horses-hoofprint-trainer)
+### [**📦 View Horses of Hoofprint Bay (v1.4.6) Installation & Checksums (`https://rateclue.com/r/horses-hoofprint-trainer`)**](https://rateclue.com/r/horses-hoofprint-trainer)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
